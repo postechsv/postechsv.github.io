@@ -1,3 +1,14 @@
+# 2027
+
+- title: "Unfolding Continuous Time: Interval-Based Tableaux for Signal Temporal Logic over Finite Signals"
+  authors: Geunyeol Yu, Jia Lee, and Kyungmin Bae
+  venue: ACM SIGPLAN Symposium on Principles of Programming Languages (POPL)
+  year: 2027
+  month: 1
+  tag: conference
+  link: https://arxiv.org/abs/2611.40900
+
+
 # 2026
 
 - title: "LF-mc: An Efficient Verifier for Lingua Franca"
@@ -13,6 +24,7 @@
   venue: Formal Aspects of Computing
   year: 2026
   tag: journal
+  link: https://doi.org/10.1145/3837076
 
 - title: "Generating Invariants by Deductive Model Checking"
   authors: Kyungmin Bae, Santiago Escobar, Raúl López-Rueda, José Meseguer, and Julia Sapiña
@@ -20,6 +32,7 @@
   year: 2026
   month: 4
   tag: conference #workshop
+  link: https://wrla2026.github.io/preproceedings/preproceedings.pdf#page=102
 
 - title: "An Activation Property-Based Framework for Efficient Neural Network Verification"
   authors: Seunghyun Chae
@@ -35,6 +48,14 @@
   month: 4
   tag: conference
   link: https://link.springer.com/chapter/10.1007/978-3-032-22749-2_2
+
+- title: "DM-Check: Verifying invariants of concurrent systems by deductive model checking"
+  authors: Kyungmin Bae, Santiago Escobar, Raúl López-Rueda, José Meseguer, and Julia Sapiña
+  venue: Journal of Logical and Algebraic Methods in Programming 149
+  year: 2026
+  month: 3
+  tag: journal
+  link: https://www.sciencedirect.com/science/article/pii/S2352220825000732
 
 - title: "모델체킹을 위한 강화학습 기반 휴리스틱 학습"
   authors: 강혜윤, 손병호, 배경민
@@ -86,14 +107,6 @@
   month: 12
   tag: journal
   link: https://link.springer.com/article/10.1007/s10009-025-00831-z
-
-- title: "DM-Check: Verifying invariants of concurrent systems by deductive model checking"
-  authors: Kyungmin Bae, Santiago Escobar, Raúl López-Rueda, José Meseguer, and Julia Sapiña
-  venue: Journal of Logical and Algebraic Methods in Programming 149
-  year: 2025
-  month: 12
-  tag: journal
-  link: https://www.sciencedirect.com/science/article/pii/S2352220825000732
 
 - title: "SMT-based robust model checking for signal temporal logic"
   authors: Jia Lee, Geunyeol Yu, and Kyungmin Bae
@@ -400,6 +413,7 @@
   venue: ACM
   year: 2020
   tag: book
+  link: https://doi.org/10.1145/3372020
 
 - title: "구조적 성질을 활용한 심층신경망의 정형검증 기법"
   authors: 정문현, 배경민
@@ -573,7 +587,7 @@
   tag: conference
   link: https://link.springer.com/chapter/10.1007/978-3-319-06410-9_7
 
-- title: "Infinite-State Model Checking of LTLR Formulas Unsing Narrowing"
+- title: "Infinite-State Model Checking of LTLR Formulas Using Narrowing"
   authors: Kyungmin Bae and José Meseguer
   venue: International Workshop on Rewriting Logic and its Applications (WRLA)
   year: 2014
@@ -698,3 +712,4 @@
   venue: International Workshop on Rule-Based Programming
   year: 2008
   tag: conference #workshop
+  link: https://doi.org/10.1016/j.entcs.2012.11.009
